@@ -1,0 +1,20 @@
+services:
+  springboot-app:
+    build:
+      context: ./spring-boot-ai-chatbot
+      dockerfile: Dockerfile
+    platform: linux/arm64
+    environment:
+      SPRING_AI_OPENAI_API_KEY: ${SPRING_AI_OPENAI_API_KEY}
+    ports:
+      - "8080:8080"
+
+  chatbot-ui:
+    build:
+      context: ./chatbot-ui
+      dockerfile: Dockerfile
+    platform: linux/arm64
+    ports:
+      - "3000:80"
+    depends_on:
+      - springboot-app
