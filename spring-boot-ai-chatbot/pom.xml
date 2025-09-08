@@ -8,11 +8,11 @@
 		<version>3.3.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>in.vikasrajput.ai</groupId>
-	<artifactId>chatbot</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name>Spring Boot ChatBot</name>
-	<description>Your friendly personal assistant powered by OpenAI</description>
+	<groupId>com.hemika.ai</groupId>
+<artifactId>ai-chatdesk</artifactId>
+<version>0.0.1-SNAPSHOT</version>
+<name>AI Chatdesk</name>
+<description>A simple Spring Boot + React chatbot powered by OpenAI</description>
 	<url/>
 	<licenses>
 		<license/>
